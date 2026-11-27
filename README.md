@@ -37,3 +37,16 @@ DocuMind-AI/
 | SVM - Linear (Baseline) | 0.7582 | 0.7607 | 0.7582 | 0.7577 | 24.1 |
 | Random Forest (Baseline) | 0.7740 | 0.7758 | 0.7740 | 0.7736 | 45.2 |
 | Hybrid RAG Synthesizer (ChromaDB + BM25) | 0.9500 | 0.9480 | 0.9520 | 0.9500 | 129.6 |
+
+## 🔌 API Endpoints Overview
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/health` | Returns API status, total indexed chunks, and retriever readiness. |
+| `POST` | `/ingest` | Splits raw document text into semantic chunks and updates the hybrid index. |
+| `POST` | `/query` | Executes hybrid dense-sparse retrieval and returns a grounded answer with citations. |
+
+---
+
+## 👤 Author
+* **Shreeraksha** — MSc in Data Analytics | AI & Machine Learning Engineer
