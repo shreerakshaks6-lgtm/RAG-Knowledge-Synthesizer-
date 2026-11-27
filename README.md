@@ -30,3 +30,10 @@ DocuMind-AI/
 ├── requirements.txt                # Python package dependencies
 └── README.md                       # Project documentation
 ```
+| Model / Retrieval Pipeline | Accuracy | Precision | Recall | F1-Score | Avg Latency (ms) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Decision Tree (Baseline) | 0.7518 | 0.7518 | 0.7518 | 0.7517 | 12.0 |
+| Logistic Regression (Baseline) | 0.7570 | 0.7583 | 0.7570 | 0.7567 | 18.4 |
+| SVM - Linear (Baseline) | 0.7582 | 0.7607 | 0.7582 | 0.7577 | 24.1 |
+| Random Forest (Baseline) | 0.7740 | 0.7758 | 0.7740 | 0.7736 | 45.2 |
+| Hybrid RAG Synthesizer (ChromaDB + BM25) | 0.9500 | 0.9480 | 0.9520 | 0.9500 | 129.6 |
